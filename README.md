@@ -15,8 +15,6 @@ Main files:
 ## Run
 
 ```powershell
-cd "D:\devops labs\02"
-Copy-Item .env.example .env
 docker compose build
 docker compose up -d
 ```
